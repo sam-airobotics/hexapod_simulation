@@ -41,8 +41,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/L1_Hip.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Blue">
+                <color rgba="0.0 0.0 1.0 1.0"/>
             </material>
         </visual>
         <collision name="L1_Hip_collision">
@@ -63,8 +63,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/L2_Hip.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Blue">
+                <color rgba="0.0 0.0 1.0 1.0"/>
             </material>
         </visual>
         <collision name="L2_Hip_collision">
@@ -85,8 +85,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/L3_Hip.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Blue">
+                <color rgba="0.0 0.0 1.0 1.0"/>
             </material>
         </visual>
         <collision name="L3_Hip_collision">
@@ -107,8 +107,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/R1_Hip.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Blue">
+                <color rgba="0.0 0.0 1.0 1.0"/>
             </material>
         </visual>
         <collision name="R1_Hip_collision">
@@ -129,8 +129,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/R2_Hip.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Blue">
+                <color rgba="0.0 0.0 1.0 1.0"/>
             </material>
         </visual>
         <collision name="R2_Hip_collision">
@@ -151,8 +151,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/R3_Hip.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Blue">
+                <color rgba="0.0 0.0 1.0 1.0"/>
             </material>
         </visual>
         <collision name="R3_Hip_collision">
@@ -173,8 +173,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/R1_Crus.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Black">
-                <color rgba="0.0 0.0 0.0 1.0"/>
+            <material name="Yellow">
+                <color rgba="1.0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="R1_Crus_collision">
@@ -195,8 +195,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/R2_Crus.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Black">
-                <color rgba="0.0 0.0 0.0 1.0"/>
+            <material name="Yellow">
+                <color rgba="1.0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="R2_Crus_collision">
@@ -217,8 +217,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/R3_Crus.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Black">
-                <color rgba="0.0 0.0 0.0 1.0"/>
+            <material name="Yellow">
+                <color rgba="1.0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="R3_Crus_collision">
@@ -239,8 +239,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/L1_Crus.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Black">
-                <color rgba="0.0 0.0 0.0 1.0"/>
+            <material name="Yellow">
+                <color rgba="1.0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="L1_Crus_collision">
@@ -261,8 +261,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/L2_Crus.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Black">
-                <color rgba="0.0 0.0 0.0 1.0"/>
+            <material name="Yellow">
+                <color rgba="1.0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="L2_Crus_collision">
@@ -283,8 +283,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/L3_Crus.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Black">
-                <color rgba="0.0 0.0 0.0 1.0"/>
+            <material name="Yellow">
+                <color rgba="1.0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="L3_Crus_collision">
@@ -437,8 +437,8 @@
             <geometry>
                 <mesh filename="package://hexapod_description/meshes/lidar_link.stl" scale="0.001 0.001 0.001" />
             </geometry>
-            <material name="Red">
-                <color rgba="1.0 0.0 0.0 1.0"/>
+            <material name="Green">
+                <color rgba=".0 1.0 0.0 1.0"/>
             </material>
         </visual>
         <collision name="lidar_link_collision">
